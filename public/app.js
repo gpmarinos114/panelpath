@@ -455,8 +455,7 @@ function renderOrder() {
     const list = document.createElement("div");
     list.className = "items";
     list.style.setProperty("--era", s.color);
-    for (const it of shown) {
-      const done = !!p[it.id];
+    const makeCard = (it, done) => {
       const card = document.createElement("div");
       card.className = "item" + (done ? " done" : "");
       card.dataset.id = it.id;
@@ -473,7 +472,35 @@ function renderOrder() {
         `<div class="seriesline">${esc(it.seriesName || "")}</div>` +
         `</div>` +
         `<button class="check" aria-pressed="${done}" aria-label="toggle read">${done ? "&#10003;" : ""}</button>`;
-      list.appendChild(card);
+      return card;
+    };
+    const groups = [];
+    if (q) groups.push({ arc: null, items: shown });
+    else for (const it of shown) {
+      const a = it.arc || null;
+      const last = groups[groups.length - 1];
+      if (last && last.arc === a) last.items.push(it);
+      else groups.push({ arc: a, items: [it] });
+    }
+    for (const g of groups) {
+      if (!g.arc) {
+        for (const it of g.items) list.appendChild(makeCard(it, !!p[it.id]));
+        continue;
+      }
+      const det = document.createElement("details");
+      det.className = "arc";
+      det.open = true;
+      const rd = g.items.filter((i) => p[i.id]).length;
+      const sum = document.createElement("summary");
+      sum.className = "arc-band";
+      sum.innerHTML = `<span class="arc-name">${esc(g.arc)}</span>` +
+        `<span class="arc-count">${rd} / ${g.items.length}</span>`;
+      det.appendChild(sum);
+      const wrap = document.createElement("div");
+      wrap.className = "arc-items";
+      for (const it of g.items) wrap.appendChild(makeCard(it, !!p[it.id]));
+      det.appendChild(wrap);
+      list.appendChild(det);
     }
     sec.appendChild(list);
     if (!q && complete) {

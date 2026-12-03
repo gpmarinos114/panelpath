@@ -295,6 +295,27 @@ main { max-width: 860px; margin: 0 auto; padding: 6px 16px 30px; }
   padding-left: 14px;
 }
 
+.arc { margin: 16px 0 4px; }
+.arc > summary.arc-band {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--era, #555) 9%, transparent);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+}
+.arc > summary::-webkit-details-marker { display: none; }
+.arc > summary.arc-band:hover { border-color: color-mix(in srgb, var(--era, #555) 45%, var(--line)); }
+.arc-name { font-weight: 700; }
+.arc-count { margin-left: auto; color: var(--dim); letter-spacing: 0; }
+.arc-items { padding-top: 2px; }
+
 .item {
   position: relative;
   display: grid;

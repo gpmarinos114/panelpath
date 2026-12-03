@@ -538,6 +538,7 @@ function cleanOrder(o) {
         ...(it.series ? { series: String(it.series).trim() } : {}),
         ...(it.seriesName ? { seriesName: String(it.seriesName).trim() } : {}),
         ...(it.num ? { num: String(it.num) } : {}),
+        ...(it.arc ? { arc: String(it.arc).trim().slice(0, 120) } : {}),
         ...(it.cv && it.cv.v && it.cv.i ? { cv: { v: Number(it.cv.v), i: Number(it.cv.i) } } : {}),
       })),
     })),
