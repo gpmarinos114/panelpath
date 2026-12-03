@@ -14,18 +14,18 @@ Comics are published out of order: crossovers interleave, spin-offs slot between
 It ships with sixteen community-compiled orders ready to go:
 
 - **Attack on Titan** — Hajime Isayama, the complete 34-volume run in story arcs, plus both *No Regrets* volumes (36 items)
-- **Avengers: Hickman's Saga** — the complete Hickman era across *Avengers*, *New Avengers*, *Infinity* and *Secret Wars*, interleaved as designed (94 items)
-- **Berserk** — Kentaro Miura, the complete run in the Dark Horse Deluxe 3-in-1 editions (14 volumes)
+- **Avengers: Hickman's Saga** — the complete Hickman era across *Avengers*, *New Avengers*, *Avengers World*, *Infinity* and *Secret Wars*, interleaved as designed (116 items)
+- **Berserk** — Kentaro Miura, the complete run in the Dark Horse Deluxe 3-in-1 editions, plus vols. 42–43 (16 volumes)
 - **Dragon Ball** — Akira Toriyama, the complete 42-volume run (1984–1995; vols. 17–42 were published as *Dragon Ball Z*)
 - **Hellboy** — Mignola's core story + B.P.R.D., in the community-standard omnibus reading order
 - **Invincible** — Robert Kirkman, the complete 144-issue run with the spin-offs slotted at their recommended points
 - **Judge Dredd** — where to start: the Essential volumes in story order, from *America* and *Dredd vs. Death* through the mega-epics, plus the completist routes (10 books)
-- **One Piece** — Eiichiro Oda, VIZ volumes 1–112 in 11 arc sections (ongoing)
+- **One Piece** — Eiichiro Oda, VIZ volumes 1–113 in 11 arc sections (ongoing)
 - **Pokémon Adventures** — Hidenori Kusaka, the original 29-volume run (Red, Green & Blue through Emerald), with the VIZ Deluxe hardcovers tracked as they release (29 volumes)
-- **Power Rangers** — BOOM! Studios, the complete 2016–2026 continuity (201 items, deluxe-edition sequencing)
+- **Power Rangers** — BOOM! Studios, the complete 2016–2026 continuity (203 items, deluxe-edition sequencing)
 - **Saga** — Brian K. Vaughan and Fiona Staples, issues #1–72 in the collected arcs (ongoing)
 - **Spider-Man** — where to start: the 1960s origin run, the current Ultimate universe, and the classics after (10 books)
-- **Teenage Mutant Ninja Turtles** — IDW, the 2011–2024 run: the 150-issue main series with the canon mini-series interleaved at their publication points, plus the Batman crossovers and the Last Ronin saga in Extras (243 items)
+- **Teenage Mutant Ninja Turtles** — IDW, the 2011–2024 run: the 150-issue main series with the canon mini-series interleaved at their publication points, plus the Batman crossovers, the Jennika minis and the Last Ronin saga in Extras (252 items)
 - **The Sandman** — Neil Gaiman, the complete 75-issue run with the Special and Overture (82 items)
 - **The Walking Dead** — Robert Kirkman, the complete 193-issue run with the Negan specials placed
 - **X-Men: The Krakoa Era** — the core Krakoan line, phase by phase: House of X / Powers of X through Fall of X, with X of Swords in full (131 items)
