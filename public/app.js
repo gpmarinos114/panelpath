@@ -291,6 +291,25 @@ function progressFor() {
   return (CURRENT && PROGRESS[CURRENT.id]) || {};
 }
 
+function arcSlug(name) {
+  return String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
+function jumpToId(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const hdr = document.querySelector("header#top");
+  const off = (hdr ? hdr.getBoundingClientRect().height : 0) + 10;
+  const y = Math.max(0, window.scrollY + el.getBoundingClientRect().top - off);
+  const before = window.scrollY;
+  window.scrollTo({ top: y, behavior: "smooth" });
+  setTimeout(() => {
+    if (Math.abs(window.scrollY - before) < 2 && Math.abs(window.scrollY - y) > 4) {
+      window.scrollTo(0, y);
+    }
+  }, 150);
+}
+
 function renderChips() {
   const nav = $("#chips");
   nav.innerHTML = "";
@@ -313,25 +332,40 @@ function renderChips() {
   const nextChip = mk("Next unread", null);
   nextChip.addEventListener("click", jumpToNextUnread);
   nav.appendChild(nextChip);
+  const sel = document.createElement("select");
+  sel.className = "jump";
+  sel.setAttribute("aria-label", "Jump to a decade or arc");
+  const ph = document.createElement("option");
+  ph.value = "";
+  ph.textContent = "Jump to\u2026";
+  sel.appendChild(ph);
   for (const s of CURRENT.sections) {
-    const b = mk(s.name, s.color);
-    b.addEventListener("click", () => {
-      const el = document.getElementById("era-" + s.id);
-      if (!el) return;
-      const hdr = document.querySelector("header#top");
-      const off = (hdr ? hdr.getBoundingClientRect().height : 0) + 10;
-      const y = Math.max(0, window.scrollY + el.getBoundingClientRect().top - off);
-      const before = window.scrollY;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      setTimeout(() => {
-        // fallback for environments where smooth scrolling doesn't animate (it would stay put)
-        if (Math.abs(window.scrollY - before) < 2 && Math.abs(window.scrollY - y) > 4) {
-          window.scrollTo(0, y);
-        }
-      }, 150);
-    });
-    nav.appendChild(b);
+    const og = document.createElement("optgroup");
+    og.label = s.name;
+    const start = document.createElement("option");
+    start.value = "era-" + s.id;
+    start.textContent = s.name + " \u2014 start";
+    og.appendChild(start);
+    const seen = new Set();
+    for (const it of s.items) {
+      if (!it.arc || seen.has(it.arc)) continue;
+      seen.add(it.arc);
+      const o = document.createElement("option");
+      o.value = "arc-" + s.id + "-" + arcSlug(it.arc);
+      o.textContent = "\u21b3 " + it.arc;
+      og.appendChild(o);
+    }
+    sel.appendChild(og);
   }
+  sel.addEventListener("change", () => {
+    if (!sel.value) return;
+    jumpToId(sel.value);
+    const back = sel.value;
+    sel.value = "";
+    sel.blur();
+    sel.dataset.last = back;
+  });
+  nav.appendChild(sel);
 }
 
 function collapsedSet() {
@@ -495,20 +529,21 @@ function renderOrder() {
         for (const it of g.items) list.appendChild(makeCard(it, !!p[it.id]));
         continue;
       }
-      const det = document.createElement("details");
-      det.className = "arc";
-      det.open = true;
       const rd = g.items.filter((i) => p[i.id]).length;
-      const sum = document.createElement("summary");
-      sum.className = "arc-band";
-      sum.innerHTML = `<span class="arc-name">${esc(g.arc)}</span>` +
+      const band = document.createElement("div");
+      band.className = "arc-band";
+      band.id = "arc-" + s.id + "-" + arcSlug(g.arc);
+      band.innerHTML = `<span class="arc-name">${esc(g.arc)}</span>` +
         `<span class="arc-count">${rd} / ${g.items.length}</span>`;
-      det.appendChild(sum);
+      list.appendChild(band);
       const wrap = document.createElement("div");
       wrap.className = "arc-items";
       for (const it of g.items) wrap.appendChild(makeCard(it, !!p[it.id]));
-      det.appendChild(wrap);
-      list.appendChild(det);
+      list.appendChild(wrap);
+      const end = document.createElement("div");
+      end.className = "arc-end";
+      end.textContent = "End of " + g.arc;
+      list.appendChild(end);
     }
     sec.appendChild(list);
     if (!q && complete) {
