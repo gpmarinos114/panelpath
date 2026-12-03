@@ -254,6 +254,7 @@ function orderMeta(order, progress) {
     id: order.id,
     title: order.title,
     subtitle: order.subtitle || "",
+    status: order.status === "done" || order.status === "running" ? order.status : null,
     credit: order.credit || "",
     buy: order.buy || null,
     total,
