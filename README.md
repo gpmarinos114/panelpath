@@ -15,7 +15,6 @@ It ships with eighteen community-compiled orders ready to go:
 
 - **Attack on Titan** — Hajime Isayama, the complete 34-volume run in story arcs, plus both *No Regrets* volumes (36 items)
 - **Avengers: Hickman's Saga** — the complete Hickman era across *Avengers*, *New Avengers*, *Infinity* and *Secret Wars*, interleaved as designed (94 items)
-- **Batman** — where to start: the essential collected editions in reading order, from Year One through the modern gateways (13 books)
 - **Batman: Grant Morrison** — the complete run (2006–2013) with Final Crisis and *The Return of Bruce Wayne* interleaved (80 items)
 - **Berserk** — Kentaro Miura, the complete run in the Dark Horse Deluxe 3-in-1 editions (14 volumes)
 - **Dragon Ball** — Akira Toriyama, the complete 42-volume run (1984–1995; vols. 17–42 were published as *Dragon Ball Z*)
