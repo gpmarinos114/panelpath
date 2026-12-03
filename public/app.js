@@ -476,11 +476,19 @@ function renderOrder() {
     };
     const groups = [];
     if (q) groups.push({ arc: null, items: shown });
-    else for (const it of shown) {
-      const a = it.arc || null;
-      const last = groups[groups.length - 1];
-      if (last && last.arc === a) last.items.push(it);
-      else groups.push({ arc: a, items: [it] });
+    else {
+      const byArc = new Map();
+      for (const it of shown) {
+        const a = it.arc || null;
+        if (a) {
+          if (!byArc.has(a)) { const g = { arc: a, items: [] }; byArc.set(a, g); groups.push(g); }
+          byArc.get(a).items.push(it);
+        } else {
+          const last = groups[groups.length - 1];
+          if (last && last.arc === null) last.items.push(it);
+          else groups.push({ arc: null, items: [it] });
+        }
+      }
     }
     for (const g of groups) {
       if (!g.arc) {
