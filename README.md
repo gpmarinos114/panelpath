@@ -19,7 +19,7 @@ It ships with sixteen community-compiled orders ready to go:
 - **Dragon Ball** — Akira Toriyama, the complete 42-volume run (1984–1995; vols. 17–42 were published as *Dragon Ball Z*)
 - **Hellboy** — Mignola's core story + B.P.R.D., in the community-standard omnibus reading order
 - **Invincible** — Robert Kirkman, the complete 144-issue run with the spin-offs slotted at their recommended points
-- **Judge Dredd** — where to start: the Essential volumes in story order, from *America* and *Dredd vs. Death* through the mega-epics, plus the completist routes (10 books)
+- **Judge Dredd** — the complete Case Files run in order, plus a start-here shelf of the ten essential books (57 volumes)
 - **One Piece** — Eiichiro Oda, VIZ volumes 1–113 in 11 arc sections (ongoing)
 - **Pokémon Adventures** — Hidenori Kusaka, the original 29-volume run (Red, Green & Blue through Emerald), with the VIZ Deluxe hardcovers tracked as they release (29 volumes)
 - **Power Rangers** — BOOM! Studios, the complete 2016–2026 continuity (203 items, deluxe-edition sequencing)
@@ -28,7 +28,7 @@ It ships with sixteen community-compiled orders ready to go:
 - **Teenage Mutant Ninja Turtles** — IDW, the 2011–2024 run: the 150-issue main series with the canon mini-series interleaved at their publication points, plus the Batman crossovers, the Jennika minis and the Last Ronin saga in Extras (252 items)
 - **The Sandman** — Neil Gaiman, the complete 75-issue run with the Special and Overture (82 items)
 - **The Walking Dead** — Robert Kirkman, the complete 193-issue run with the Negan specials placed
-- **X-Men: The Krakoa Era** — the core Krakoan line, phase by phase: House of X / Powers of X through Fall of X, with X of Swords in full (131 items)
+- **X-Men: The Krakoa Era** — the core Krakoan line, phase by phase: House of X / Powers of X through Fall of X, with X of Swords in full (558 items)
 
 More lines are data, not code — see *Adding a reading order* below, and [CONTRIBUTING.md](CONTRIBUTING.md).
 
