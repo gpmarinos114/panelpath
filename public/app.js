@@ -126,7 +126,7 @@ async function showHome() {
     card.href = "#/o/" + o.id + (inProg ? "?go=next" : "");
     const pct = o.total ? Math.round((o.read / o.total) * 100) : 0;
     const complete = o.total > 0 && o.read === o.total;
-    const statusLabel = o.status === "running" ? "Ongoing" : o.status === "done" ? "Done" : "";
+    const statusLabel = o.status === "running" ? "Ongoing" : o.status === "done" ? "Ended" : "";
     card.innerHTML =
       `<div class="oc-top"><span class="oc-title">${esc(o.title)}</span>` +
       (statusLabel ? `<span class="oc-status ${o.status}">${statusLabel}</span>` : "") +
