@@ -1,5 +1,15 @@
 /* PanelPath — client (multi-order) */
-const ASSET_V = 19;
+// Read the cache-buster off this script's own URL so the reload check can never
+// loop on a stale hardcoded value when index.html moves to a new ?v=.
+const ASSET_V = (() => {
+  try {
+    const src = (document.currentScript && document.currentScript.src) || "";
+    const m = src.match(/[?&]v=(\d+)/);
+    return m ? Number(m[1]) : 0;
+  } catch {
+    return 0;
+  }
+})();
 
 const $ = (s) => document.querySelector(s);
 let PROGRESS = {};   // { orderId: { itemId: ts } }
@@ -931,7 +941,16 @@ function scheduleVersionCheck() {
   const check = async () => {
     try {
       const { v } = await fetch("/api/version").then((r) => r.json());
-      if (v > ASSET_V) location.reload();
+      if (v > ASSET_V) {
+        // Reload at most once per build: a stale cached index.html can keep
+        // ASSET_V low forever, and without this guard that is an endless loop.
+        const key = "pp_reload_for";
+        try {
+          if (sessionStorage.getItem(key) === String(v)) return;
+          sessionStorage.setItem(key, String(v));
+        } catch {}
+        location.reload();
+      }
     } catch {}
   };
   setTimeout(check, 4000);
