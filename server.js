@@ -520,6 +520,7 @@ function cleanOrder(o) {
     id: o.id,
     title: String(o.title).trim(),
     subtitle: String(o.subtitle || "").trim(),
+    ...(o.status === "done" || o.status === "running" ? { status: o.status } : {}),
     credit: String(o.credit || "").trim(),
     sections: o.sections.map((s) => ({
       id: String(s.id),
