@@ -11,9 +11,10 @@
 
 Comics are published out of order: crossovers interleave, spin-offs slot between issues, and the "right" way through a run is rarely issue #1 → #N. PanelPath turns that into a simple checklist. Each **reading order** is one file; the app gives it a timeline view with cover art, section progress, and tap-to-check-off persistence that syncs across every device that opens it.
 
-It ships with fifteen community-compiled orders ready to go:
+It ships with sixteen community-compiled orders ready to go:
 
 - **Attack on Titan** — Hajime Isayama, the complete 34-volume run in story arcs, plus both *No Regrets* volumes (36 items)
+- **Avengers: Armageddon** — the 2026 event issue by issue: the road through *One World Under Doom*, the Captain America and Wolverine preludes, the main event with *Hell's Angel* interleaved, and the aftermath (64 items)
 - **Avengers: Hickman's Saga** — the complete Hickman era across *Avengers*, *New Avengers*, *Avengers World*, *Infinity* and *Secret Wars*, interleaved as designed (116 items)
 - **Berserk** — Kentaro Miura, the complete run in the Dark Horse Deluxe 3-in-1 editions, plus vols. 42–43 (16 volumes)
 - **Dragon Ball** — Akira Toriyama, the complete 42-volume run (1984–1995; vols. 17–42 were published as *Dragon Ball Z*)

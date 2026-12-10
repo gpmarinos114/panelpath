@@ -1,0 +1,860 @@
+{
+ "id": "avengers-armageddon",
+ "title": "Avengers: Armageddon",
+ "subtitle": "The 2026 event and the road to it \u2014 Doom's fall, Red Hulk's war, and the new Avengers era",
+ "status": "running",
+ "credit": "Issue-level reading order compiled from Marvel solicits and ComicVine publication data. Interleaving follows the event guides; the collected editions that cover each section are linked below. Unofficial fan project.",
+ "sections": [
+  {
+   "id": "S1",
+   "name": "Road to Armageddon",
+   "years": "2025\u20132026",
+   "color": "#6b5a3e",
+   "tagline": "Doom's fall and the vacuum it leaves: Emperor Doom's year, Ross's Latveria campaign, and the weapons Doom left behind. Red Hulk and Dungeons of Doom are optional background; The Will of Doom bridges straight into the event (and is also reprinted in Avengers: Armageddon).",
+   "buy": [
+    {
+     "label": "One World Under Doom Omnibus",
+     "url": "https://www.amazon.com/s?k=One+World+Under+Doom+Omnibus"
+    },
+    {
+     "label": "Red Hulk Vol. 1: Prisoner of War",
+     "url": "https://www.amazon.com/s?k=Red+Hulk+Volume+1+Prisoner+of+War"
+    },
+    {
+     "label": "Red Hulk Vol. 2: Mission: Latveria",
+     "url": "https://www.amazon.com/s?k=Red+Hulk+Volume+2+Mission+Latveria"
+    },
+    {
+     "label": "Dungeons of Doom",
+     "url": "https://www.amazon.com/s?k=Dungeons+of+Doom+Marvel"
+    }
+   ],
+   "items": [
+    {
+     "id": "aa-owud-1",
+     "label": "One World Under Doom #1",
+     "title": "Chapter One: The Exercise of Power",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "1",
+     "cv": {
+      "v": 162403,
+      "i": 1095605
+     }
+    },
+    {
+     "id": "aa-owud-2",
+     "label": "One World Under Doom #2",
+     "title": "Chapter Two: The Free World",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "2",
+     "cv": {
+      "v": 162403,
+      "i": 1099509
+     }
+    },
+    {
+     "id": "aa-owud-3",
+     "label": "One World Under Doom #3",
+     "title": "Chapter Three: The Devil We Know",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "3",
+     "cv": {
+      "v": 162403,
+      "i": 1106062
+     }
+    },
+    {
+     "id": "aa-owud-4",
+     "label": "One World Under Doom #4",
+     "title": "Chapter 4: Dormammu vs Doom",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "4",
+     "cv": {
+      "v": 162403,
+      "i": 1109655
+     }
+    },
+    {
+     "id": "aa-owud-5",
+     "label": "One World Under Doom #5",
+     "title": "Chapter Five: One World Under Doom",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "5",
+     "cv": {
+      "v": 162403,
+      "i": 1115825
+     }
+    },
+    {
+     "id": "aa-owud-6",
+     "label": "One World Under Doom #6",
+     "title": "Chapter Six: The Conscience of the King",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "6",
+     "cv": {
+      "v": 162403,
+      "i": 1124660
+     }
+    },
+    {
+     "id": "aa-owud-7",
+     "label": "One World Under Doom #7",
+     "title": "Chapter Seven: Doom Versus Everyone",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "7",
+     "cv": {
+      "v": 162403,
+      "i": 1131767
+     }
+    },
+    {
+     "id": "aa-owud-8",
+     "label": "One World Under Doom #8",
+     "title": "Chapter Eight: To Will the Good",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "8",
+     "cv": {
+      "v": 162403,
+      "i": 1138113
+     }
+    },
+    {
+     "id": "aa-owud-9",
+     "label": "One World Under Doom #9",
+     "title": "Chapter Nine: The White Sail of Her Soul",
+     "series": "OWUD",
+     "seriesName": "One World Under Doom (2025)",
+     "num": "9",
+     "cv": {
+      "v": 162403,
+      "i": 1144095
+     }
+    },
+    {
+     "id": "aa-rh-1",
+     "label": "Red Hulk #1",
+     "title": "Think Tank",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "1",
+     "cv": {
+      "v": 162531,
+      "i": 1097006
+     }
+    },
+    {
+     "id": "aa-rh-2",
+     "label": "Red Hulk #2",
+     "title": "The Great Escape",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "2",
+     "cv": {
+      "v": 162531,
+      "i": 1100288
+     }
+    },
+    {
+     "id": "aa-rh-3",
+     "label": "Red Hulk #3",
+     "title": "Uncharted Territory",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "3",
+     "cv": {
+      "v": 162531,
+      "i": 1107189
+     }
+    },
+    {
+     "id": "aa-rh-4",
+     "label": "Red Hulk #4",
+     "title": "Enemies of the State",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "4",
+     "cv": {
+      "v": 162531,
+      "i": 1109657
+     }
+    },
+    {
+     "id": "aa-rh-5",
+     "label": "Red Hulk #5",
+     "title": "Prisoner of War",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "5",
+     "cv": {
+      "v": 162531,
+      "i": 1114018
+     }
+    },
+    {
+     "id": "aa-rh-6",
+     "label": "Red Hulk #6",
+     "title": "Traitor",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "6",
+     "cv": {
+      "v": 162531,
+      "i": 1119102
+     }
+    },
+    {
+     "id": "aa-rh-7",
+     "label": "Red Hulk #7",
+     "title": "Lab Rat",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "7",
+     "cv": {
+      "v": 162531,
+      "i": 1124664
+     }
+    },
+    {
+     "id": "aa-rh-8",
+     "label": "Red Hulk #8",
+     "title": "Allies",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "8",
+     "cv": {
+      "v": 162531,
+      "i": 1131768
+     }
+    },
+    {
+     "id": "aa-rh-9",
+     "label": "Red Hulk #9",
+     "title": "Mission: Latveria",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "9",
+     "cv": {
+      "v": 162531,
+      "i": 1136117
+     }
+    },
+    {
+     "id": "aa-rh-10",
+     "label": "Red Hulk #10",
+     "title": "Red Flag",
+     "series": "RH",
+     "seriesName": "Red Hulk (2025)",
+     "num": "10",
+     "cv": {
+      "v": 162531,
+      "i": 1143298
+     }
+    },
+    {
+     "id": "aa-wod-1",
+     "label": "The Will of Doom #1",
+     "title": "",
+     "series": "WOD",
+     "seriesName": "The Will of Doom (2026)",
+     "num": "1",
+     "cv": {
+      "v": 169520,
+      "i": 1149819
+     }
+    },
+    {
+     "id": "aa-dod-1",
+     "label": "Dungeons of Doom #1",
+     "title": "The Whisper Man; The Latverian Freedom Fighters; Sviksemi; The Wakandan",
+     "series": "DOD",
+     "seriesName": "Dungeons of Doom (2026)",
+     "num": "1",
+     "cv": {
+      "v": 170103,
+      "i": 1152751
+     }
+    },
+    {
+     "id": "aa-dod-2",
+     "label": "Dungeons of Doom #2",
+     "title": "The Whisper Man",
+     "series": "DOD",
+     "seriesName": "Dungeons of Doom (2026)",
+     "num": "2",
+     "cv": {
+      "v": 170103,
+      "i": 1156280
+     }
+    },
+    {
+     "id": "aa-dod-3",
+     "label": "Dungeons of Doom #3",
+     "title": "Chapter One: The Whisper Man; Chapter Two: Sviksemi; Chapter Three: The Wakandan; Chapter Four: The Freedom Fighters; Epilogue",
+     "series": "DOD",
+     "seriesName": "Dungeons of Doom (2026)",
+     "num": "3",
+     "cv": {
+      "v": 170103,
+      "i": 1160272
+     }
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "name": "Prelude: Doom's Shadow",
+   "years": "2025\u20132026",
+   "color": "#5e4f6b",
+   "tagline": "Zdarsky's Captain America is the spine: the new Captain America, David Colton, then the search for Doom's weapons with Wolverine. Ultimate Impact: Reborn is set before the event (Armageddon #3 references it) and reads here.",
+   "buy": [
+    {
+     "label": "Captain America Vol. 1: Our Secret Wars",
+     "url": "https://www.amazon.com/s?k=Captain+America+Volume+1+Our+Secret+Wars"
+    },
+    {
+     "label": "Captain America Vol. 2: Doom's Shadow",
+     "url": "https://www.amazon.com/s?k=Captain+America+Volume+2+Doom%27s+Shadow"
+    },
+    {
+     "label": "Wolverine: Weapons of Armageddon",
+     "url": "https://www.amazon.com/s?k=Wolverine+Weapons+of+Armageddon"
+    },
+    {
+     "label": "Ultimate Impact: Reborn",
+     "url": "https://www.amazon.com/s?k=Ultimate+Impact+Reborn+Marvel"
+    }
+   ],
+   "items": [
+    {
+     "id": "aa-cap-1",
+     "label": "Captain America #1",
+     "title": "Our Secret Wars, Part One",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "1",
+     "cv": {
+      "v": 165232,
+      "i": 1117434
+     }
+    },
+    {
+     "id": "aa-cap-2",
+     "label": "Captain America #2",
+     "title": "Our Secret Wars, Part 2",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "2",
+     "cv": {
+      "v": 165232,
+      "i": 1124637
+     }
+    },
+    {
+     "id": "aa-cap-3",
+     "label": "Captain America #3",
+     "title": "Our Secret Wars, Part 3",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "3",
+     "cv": {
+      "v": 165232,
+      "i": 1131762
+     }
+    },
+    {
+     "id": "aa-cap-4",
+     "label": "Captain America #4",
+     "title": "Our Secret Wars, Part 4",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "4",
+     "cv": {
+      "v": 165232,
+      "i": 1138109
+     }
+    },
+    {
+     "id": "aa-cap-5",
+     "label": "Captain America #5",
+     "title": "Our Secret Wars, Part 5",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "5",
+     "cv": {
+      "v": 165232,
+      "i": 1144090
+     }
+    },
+    {
+     "id": "aa-cap-6",
+     "label": "Captain America #6",
+     "title": "Doom's Shadow, Part 1",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "6",
+     "cv": {
+      "v": 165232,
+      "i": 1153445
+     }
+    },
+    {
+     "id": "aa-cap-7",
+     "label": "Captain America #7",
+     "title": "Doom's Shadow, Part 2",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "7",
+     "cv": {
+      "v": 165232,
+      "i": 1156266
+     }
+    },
+    {
+     "id": "aa-woa-1",
+     "label": "Wolverine: Weapons of Armageddon #1",
+     "title": "",
+     "series": "WOA",
+     "seriesName": "Wolverine: Weapons of Armageddon (2026)",
+     "num": "1",
+     "cv": {
+      "v": 170599,
+      "i": 1156330
+     }
+    },
+    {
+     "id": "aa-cap-8",
+     "label": "Captain America #8",
+     "title": "Doom's Shadow, Part 3",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "8",
+     "cv": {
+      "v": 165232,
+      "i": 1159645
+     }
+    },
+    {
+     "id": "aa-woa-2",
+     "label": "Wolverine: Weapons of Armageddon #2",
+     "title": "",
+     "series": "WOA",
+     "seriesName": "Wolverine: Weapons of Armageddon (2026)",
+     "num": "2",
+     "cv": {
+      "v": 170599,
+      "i": 1160342
+     }
+    },
+    {
+     "id": "aa-cap-9",
+     "label": "Captain America #9",
+     "title": "Doom's Shadow, Part 4",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "9",
+     "cv": {
+      "v": 165232,
+      "i": 1163602
+     }
+    },
+    {
+     "id": "aa-cap-10",
+     "label": "Captain America #10",
+     "title": "Doom's Shadow, Part 5",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "10",
+     "cv": {
+      "v": 165232,
+      "i": 1164333
+     }
+    },
+    {
+     "id": "aa-woa-3",
+     "label": "Wolverine: Weapons of Armageddon #3",
+     "title": "",
+     "series": "WOA",
+     "seriesName": "Wolverine: Weapons of Armageddon (2026)",
+     "num": "3",
+     "cv": {
+      "v": 170599,
+      "i": 1164389
+     }
+    },
+    {
+     "id": "aa-cgd-1",
+     "label": "Armageddon/X-Men #1",
+     "title": "",
+     "series": "CGD",
+     "seriesName": "Armageddon/X-Men CGD 2026",
+     "num": "1",
+     "cv": {
+      "v": 172767,
+      "i": 1170939
+     }
+    },
+    {
+     "id": "aa-cap-11",
+     "label": "Captain America #11",
+     "title": "Doom's Shadow, Part 6",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "11",
+     "cv": {
+      "v": 165232,
+      "i": 1166387
+     }
+    },
+    {
+     "id": "aa-woa-4",
+     "label": "Wolverine: Weapons of Armageddon #4",
+     "title": "",
+     "series": "WOA",
+     "seriesName": "Wolverine: Weapons of Armageddon (2026)",
+     "num": "4",
+     "cv": {
+      "v": 170599,
+      "i": 1167205
+     }
+    },
+    {
+     "id": "aa-uir-1",
+     "label": "Ultimate Impact: Reborn #1",
+     "title": "",
+     "series": "UIR",
+     "seriesName": "Ultimate Impact: Reborn (2026)",
+     "num": "1",
+     "cv": {
+      "v": 172014,
+      "i": 1167199
+     }
+    },
+    {
+     "id": "aa-uir-2",
+     "label": "Ultimate Impact: Reborn #2",
+     "title": "Crime and Punishment",
+     "series": "UIR",
+     "seriesName": "Ultimate Impact: Reborn (2026)",
+     "num": "2",
+     "cv": {
+      "v": 172014,
+      "i": 1173385
+     }
+    },
+    {
+     "id": "aa-uir-3",
+     "label": "Ultimate Impact: Reborn #3",
+     "title": "Hostile Takeover",
+     "series": "UIR",
+     "seriesName": "Ultimate Impact: Reborn (2026)",
+     "num": "3",
+     "cv": {
+      "v": 172014,
+      "i": 1183014
+     }
+    },
+    {
+     "id": "aa-uir-4",
+     "label": "Ultimate Impact: Reborn #4",
+     "title": "Why We Fight",
+     "series": "UIR",
+     "seriesName": "Ultimate Impact: Reborn (2026)",
+     "num": "4",
+     "cv": {
+      "v": 172014,
+      "i": 1188295
+     }
+    },
+    {
+     "id": "aa-uir-5",
+     "label": "Ultimate Impact: Reborn #5",
+     "title": "Meet Your Maker",
+     "series": "UIR",
+     "seriesName": "Ultimate Impact: Reborn (2026)",
+     "num": "5",
+     "cv": {
+      "v": 172014,
+      "i": 1195403
+     }
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "name": "Armageddon",
+   "years": "2026",
+   "color": "#8a3b3b",
+   "tagline": "The five-issue event interleaved with Captain America: Hell's Angel, where Steve's soul wakes in Mephisto's Hell beside Doom. Black Panther/Namor: Doomed follows Doom's soul out of Hell and runs alongside the finale.",
+   "buy": [
+    {
+     "label": "Avengers: Armageddon",
+     "url": "https://www.amazon.com/s?k=Avengers+Armageddon+Marvel"
+    },
+    {
+     "label": "Captain America Vol. 3: Hell's Angel",
+     "url": "https://www.amazon.com/s?k=Captain+America+Volume+3+Hell%27s+Angel"
+    },
+    {
+     "label": "Black Panther/Namor: Doomed",
+     "url": "https://www.amazon.com/s?k=Black+Panther+Namor+Doomed"
+    }
+   ],
+   "items": [
+    {
+     "id": "aa-aa-1",
+     "label": "Avengers: Armageddon #1",
+     "title": "",
+     "series": "AA",
+     "seriesName": "Avengers: Armageddon (2026)",
+     "num": "1",
+     "cv": {
+      "v": 172746,
+      "i": 1170858
+     }
+    },
+    {
+     "id": "aa-cap-12",
+     "label": "Captain America #12",
+     "title": "Hell's Angel, Part 1",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "12",
+     "cv": {
+      "v": 165232,
+      "i": 1173323
+     }
+    },
+    {
+     "id": "aa-aa-2",
+     "label": "Avengers: Armageddon #2",
+     "title": "",
+     "series": "AA",
+     "seriesName": "Avengers: Armageddon (2026)",
+     "num": "2",
+     "cv": {
+      "v": 172746,
+      "i": 1179747
+     }
+    },
+    {
+     "id": "aa-cap-13",
+     "label": "Captain America #13",
+     "title": "Hell's Angel, Part 2",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "13",
+     "cv": {
+      "v": 165232,
+      "i": 1179748
+     }
+    },
+    {
+     "id": "aa-cap-14",
+     "label": "Captain America #14",
+     "title": "Hell's Angel, Part 3",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "14",
+     "cv": {
+      "v": 165232,
+      "i": 1184253
+     }
+    },
+    {
+     "id": "aa-aa-3",
+     "label": "Avengers: Armageddon #3",
+     "title": "",
+     "series": "AA",
+     "seriesName": "Avengers: Armageddon (2026)",
+     "num": "3",
+     "cv": {
+      "v": 172746,
+      "i": 1188227
+     }
+    },
+    {
+     "id": "aa-cap-15",
+     "label": "Captain America #15",
+     "title": "Hell's Angel, Part 4",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "15",
+     "cv": {
+      "v": 165232,
+      "i": 1191017
+     }
+    },
+    {
+     "id": "aa-aa-4",
+     "label": "Avengers: Armageddon #4",
+     "title": "",
+     "series": "AA",
+     "seriesName": "Avengers: Armageddon (2026)",
+     "num": "4",
+     "cv": {
+      "v": 172746,
+      "i": 1193029
+     }
+    },
+    {
+     "id": "aa-aa-5",
+     "label": "Avengers: Armageddon #5",
+     "title": "Like Father, Like Son",
+     "series": "AA",
+     "seriesName": "Avengers: Armageddon (2026)",
+     "num": "5",
+     "cv": {
+      "v": 172746,
+      "i": 1197231
+     }
+    },
+    {
+     "id": "aa-cap-16",
+     "label": "Captain America #16",
+     "title": "Hell's Angel, Part 5",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "16",
+     "cv": {
+      "v": 165232,
+      "i": 1197526
+     }
+    },
+    {
+     "id": "aa-doomed-1",
+     "label": "Black Panther/Namor: Doomed #1",
+     "title": "",
+     "series": "DOOMED",
+     "seriesName": "Black Panther/Namor: Doomed (2026)",
+     "num": "1",
+     "cv": {
+      "v": 176682,
+      "i": 1191015
+     }
+    },
+    {
+     "id": "aa-doomed-2",
+     "label": "Black Panther/Namor: Doomed #2",
+     "title": "",
+     "series": "DOOMED",
+     "seriesName": "Black Panther/Namor: Doomed (2026)",
+     "num": "2",
+     "cv": {
+      "v": 176682,
+      "i": 1197524
+     }
+    },
+    {
+     "id": "aa-doomed-3",
+     "label": "Black Panther/Namor: Doomed #3",
+     "title": "",
+     "series": "DOOMED",
+     "seriesName": "Black Panther/Namor: Doomed (2026)",
+     "num": "3",
+     "cv": {
+      "v": 176682,
+      "i": 1199382
+     }
+    },
+    {
+     "id": "aa-doomed-4",
+     "label": "Black Panther/Namor: Doomed #4",
+     "title": "",
+     "series": "DOOMED",
+     "seriesName": "Black Panther/Namor: Doomed (2026)",
+     "num": "4",
+     "cv": {
+      "v": 176682,
+      "i": 1203287
+     }
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "name": "Aftermath",
+   "years": "2026\u20132027",
+   "color": "#3e5e6b",
+   "tagline": "The fallout: a new Avengers line-up, Maximum X-Men, Immortal Soldiers and Cap on the run. Amazing Spider-Man #1000 is optional context for Peter's status quo; #1003 is the event epilogue.",
+   "buy": [],
+   "items": [
+    {
+     "id": "aa-av7-1",
+     "label": "Avengers #1",
+     "title": "Assemble, Part One",
+     "series": "AV7",
+     "seriesName": "Avengers (2027)",
+     "num": "1",
+     "cv": {
+      "v": 177871,
+      "i": 1198145
+     }
+    },
+    {
+     "id": "aa-mxm-1",
+     "label": "Maximum X-Men #1",
+     "title": "A Path Unknown",
+     "series": "MXM",
+     "seriesName": "Maximum X-Men (2027)",
+     "num": "1",
+     "cv": {
+      "v": 178640,
+      "i": 1202157
+     }
+    },
+    {
+     "id": "aa-isold-1",
+     "label": "Immortal Soldiers #1",
+     "title": "One-shot",
+     "series": "IS",
+     "seriesName": "Immortal Soldiers (2027)",
+     "num": "1"
+    },
+    {
+     "id": "aa-asm-1000",
+     "label": "The Amazing Spider-Man #1000",
+     "title": "",
+     "series": "ASM",
+     "seriesName": "The Amazing Spider-Man (2025)",
+     "num": "1000",
+     "cv": {
+      "v": 163325,
+      "i": 1195342
+     }
+    },
+    {
+     "id": "aa-asm-1003",
+     "label": "The Amazing Spider-Man #1003",
+     "title": "",
+     "series": "ASM",
+     "seriesName": "The Amazing Spider-Man (2025)",
+     "num": "1003",
+     "cv": {
+      "v": 163325,
+      "i": 1198754
+     }
+    },
+    {
+     "id": "aa-cap-17",
+     "label": "Captain America #17",
+     "title": "The New World, Part 1",
+     "series": "CAP",
+     "seriesName": "Captain America (2025)",
+     "num": "17",
+     "cv": {
+      "v": 165232,
+      "i": 1198765
+     }
+    }
+   ]
+  }
+ ]
+}
